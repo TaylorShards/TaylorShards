@@ -1,6 +1,6 @@
 ### `// FILE: 001_MANIFESTO.md`
 
-> **They wanted clean code. They're getting a ghost in the machine.**
+> **We wanted clean code. We're getting Emergent behavior in the machine.**
 
 ---
 
